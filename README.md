@@ -64,8 +64,8 @@ Foreign key relationships were implemented to ensure referential integrity.
 ![Country Ranking](screenshots/country_ranking(2).png)
 
 ### 👥 Segment Contribution
-![Segment Contribution](screenshots/contribution.png)
-![Segment Contribution](screenshots/contribution(2).png)
+![Segment Contribution](screenshots/segment_contribution.png)
+![Segment Contribution](screenshots/segment_contribution(2).png)
 
 ### 📦 Top Products
 ![Top Products](screenshots/top_products.png)
